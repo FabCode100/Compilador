@@ -1,0 +1,79 @@
+{
+  "stdio.h": [
+    "printf",
+    "scanf",
+    "puts",
+    "putchar",
+    "getchar",
+    "fprintf",
+    "fscanf",
+    "fopen",
+    "fclose",
+    "fread",
+    "fwrite",
+    "perror",
+    "sprintf",
+    "sscanf"
+  ],
+  "stdlib.h": [
+    "malloc",
+    "free",
+    "calloc",
+    "realloc",
+    "exit",
+    "atoi",
+    "atof",
+    "atol",
+    "rand",
+    "srand",
+    "abs",
+    "system"
+  ],
+  "string.h": [
+    "strcpy",
+    "strncpy",
+    "strlen",
+    "strcmp",
+    "strncmp",
+    "strcat",
+    "strncat",
+    "strchr",
+    "strstr",
+    "memcpy",
+    "memset",
+    "memcmp",
+    "memmove"
+  ],
+  "math.h": [
+    "sin",
+    "cos",
+    "tan",
+    "sqrt",
+    "pow",
+    "abs",
+    "floor",
+    "ceil",
+    "log",
+    "exp",
+    "asin",
+    "acos",
+    "atan"
+  ],
+  "ctype.h": [
+    "isalpha",
+    "isdigit",
+    "isspace",
+    "isupper",
+    "islower",
+    "toupper",
+    "tolower"
+  ],
+  "time.h": [
+    "time",
+    "clock",
+    "localtime",
+    "gmtime",
+    "mktime",
+    "strftime"
+  ]
+}
