@@ -136,12 +136,6 @@ Este projeto é fornecido sob a licença MIT — sinta-se livre para estudar, mo
 
 ---
 
-Se quiser, eu posso:
-- Gerar um README em inglês também;
-- Criar um badge/CI (ex.: GitHub Actions) para rodar os testes automaticamente;
-- Adicionar imagens, GIFs e um pequeno tour da UI.
-
-Quer que eu adicione badges e configurações CI agora? 😄
 # Analisador (exemplo)
 
 Projeto de exemplo com analisador léxico, sintático e semântico e frontend em Streamlit.
